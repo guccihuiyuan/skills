@@ -59,7 +59,7 @@ description: 根据 one-travel-gz 子应用 scenic tickets 项目的依赖升级
 升级：
 
 ```json
-"@keyblade/vite-plugin-vue-pro": "^1.0.15"
+"@keyblade/vite-plugin-vue-pro": "^4.0.1"
 ```
 
 新增：
